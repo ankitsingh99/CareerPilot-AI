@@ -1,6 +1,6 @@
 # OpenRouter Zero-Cost Free Models Catalog
-# Generated: 2026-11-22 03:55:22 UTC
-# Total Active Free Models: 12
+# Generated: 2026-11-29 04:28:06 UTC
+# Total Active Free Models: 11
 # Update Frequency: Weekly (Scheduled via GitHub Actions & Antigravity Cron)
 # Zero-Cost Policy: $0.00 / prompt token, $0.00 / completion token (100% Free)
 
@@ -11,7 +11,6 @@ openrouter/free                                |   200,000 | Free Models Router
 baidu/ernie-5.5-flash-preview:free             | 1,024,000 | Baidu: ERNIE-5.5-Flash-Preview (free)
 google/gemma-4-26b-a4b-it:free                 |   262,144 | Google: Gemma 4 26B A4B  (free)
 google/gemma-4-31b-it:free                     |   262,144 | Google: Gemma 4 31B (free)
-inclusionai/ling-3.2-flash:free                | 1,048,576 | inclusionAI: Ling 3.2 Flash (free)
 liquid/lfm-3-1.7b:free                         |   262,144 | LiquidAI: LFM3-1.7B (free)
 nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free |   256,000 | NVIDIA: Nemotron 3 Nano Omni (free)
 nvidia/nemotron-3-ultra-550b-a55b:free         | 1,000,000 | NVIDIA: Nemotron 3 Ultra (free)
@@ -28,7 +27,6 @@ openrouter/free
 baidu/ernie-5.5-flash-preview:free
 google/gemma-4-26b-a4b-it:free
 google/gemma-4-31b-it:free
-inclusionai/ling-3.2-flash:free
 liquid/lfm-3-1.7b:free
 nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free
 nvidia/nemotron-3-ultra-550b-a55b:free
