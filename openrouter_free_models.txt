@@ -1,6 +1,6 @@
 # OpenRouter Zero-Cost Free Models Catalog
-# Generated: 2026-12-06 04:44:21 UTC
-# Total Active Free Models: 13
+# Generated: 2026-12-13 10:41:47 UTC
+# Total Active Free Models: 12
 # Update Frequency: Weekly (Scheduled via GitHub Actions & Antigravity Cron)
 # Zero-Cost Policy: $0.00 / prompt token, $0.00 / completion token (100% Free)
 
@@ -8,15 +8,14 @@
 MODEL ID                                       | CONTEXT   | NAME / PROVIDER
 ========================================================================================
 openrouter/free                                |   200,000 | Free Models Router
-baidu/ernie-5.5-flash-preview:free             | 1,024,000 | Baidu: ERNIE-5.5-Flash-Preview (free)
 google/gemma-4-26b-a4b-it:free                 |   262,144 | Google: Gemma 4 26B A4B  (free)
 google/gemma-4-31b-it:free                     |   262,144 | Google: Gemma 4 31B (free)
 liquid/lfm-3-1.7b:free                         |   262,144 | LiquidAI: LFM3-1.7B (free)
+meta/muse-ember-1.1:free                       | 1,048,576 | Meta: Muse Ember 1.1 (free)
 nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free |   256,000 | NVIDIA: Nemotron 3 Nano Omni (free)
 nvidia/nemotron-3-ultra-550b-a55b:free         | 1,000,000 | NVIDIA: Nemotron 3 Ultra (free)
 nvidia/nemotron-3.5-lightning:free             | 1,000,000 | NVIDIA: Nemotron 3.5 Lightning (free)
 nvidia/nemotron-3.5-super-vl:free              | 1,000,000 | NVIDIA: Nemotron 3.5 Super VL (free)
-particle-ai/particle-1:free                    | 1,048,576 | Particle AI: Particle-1 (free)
 recursive/flint-v1.1:free                      |   262,144 | Recursive: Flint 1.1 (free)
 scaledown/toolcall:free                        | 1,000,000 | ScaleDown: Toolcall (free)
 ~recursive/flint-latest:free                   |   262,144 | Recursive: Flint Latest (free)
@@ -26,15 +25,14 @@ scaledown/toolcall:free                        | 1,000,000 | ScaleDown: Toolcall
 # PLAIN MODEL IDS LIST (For automation, scripts, and direct parsing):
 # -----------------------------------------------------------------------------
 openrouter/free
-baidu/ernie-5.5-flash-preview:free
 google/gemma-4-26b-a4b-it:free
 google/gemma-4-31b-it:free
 liquid/lfm-3-1.7b:free
+meta/muse-ember-1.1:free
 nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free
 nvidia/nemotron-3-ultra-550b-a55b:free
 nvidia/nemotron-3.5-lightning:free
 nvidia/nemotron-3.5-super-vl:free
-particle-ai/particle-1:free
 recursive/flint-v1.1:free
 scaledown/toolcall:free
 ~recursive/flint-latest:free
